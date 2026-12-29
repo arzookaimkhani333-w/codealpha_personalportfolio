@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Arzoo Tasleem Arif, Web Developer">
+  <title>Arzoo Tasleem Arif | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <div class="glow" id="glow"></div>
+
+  <header class="nav">
+    <a href="#home" class="logo">&lt;ATA /&gt;</a>
+    <nav id="menu" class="menu">
+      <button id="closeBtn" class="close" aria-label="Close menu">✕</button>
+      <a href="#all">View All</a>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="menuBtn" class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false">☰ Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="badge"><span class="dot"></span> Open to internships &amp; work</p>
+        <h1>Hi, I'm <span class="grad">Arzoo Tasleem Arif</span></h1>
+        <h2>I am <span id="typed">a Web Developer</span><span class="caret">|</span></h2>
+        <p class="lead">BS Computer Science student who enjoys building simple, clean and useful projects.</p>
+        <div class="btns">
+          <a href="#projects" class="btn primary">View My Work</a>
+          <a href="#contact" class="btn">Hire Me</a>
+        </div>
+      </div>
+      <div class="code-card tilt">
+        <div class="bar"><i></i><i></i><i></i></div>
+<pre><code><b>const</b> developer = {
+  name: <em>"Arzoo Tasleem Arif"</em>,
+  role: <em>"Web Developer"</em>,
+  skills: [<em>"HTML"</em>, <em>"CSS"</em>, <em>"Java"</em>]
+};</code></pre>
+      </div>
+    </section>
+
+    <section id="about">
+      <h3 class="title reveal">About <span class="grad">Me</span></h3>
+      <div class="intro reveal">
+        <p>I'm Arzoo, a BS Computer Science student from Karachi. I enjoy building useful projects, learning new skills and capturing campus events through photography.</p>
+      </div>
+      <div class="facts reveal">
+        <div class="card fact"><span>🎓</span><small>Degree</small><strong>BS Computer Science</strong></div>
+        <div class="card fact"><span>🏫</span><small>University</small><strong>Jinnah University for Women</strong></div>
+        <div class="card fact"><span>📍</span><small>Location</small><strong>Karachi</strong></div>
+        <div class="card fact"><span>💼</span><small>Status</small><strong>Open to internships &amp; work</strong></div>
+      </div>
+      <h4 class="sub reveal">What I <span class="grad">Do</span></h4>
+      <div class="grid reveal">
+        <article class="card do tilt"><span>🌐</span><h4>Web Design</h4><p>Building clean, responsive pages with HTML and CSS.</p></article>
+        <article class="card do tilt"><span>☕</span><h4>Programming</h4><p>Java, Python and Data Structures.</p></article>
+        <article class="card do tilt"><span>📸</span><h4>Photography</h4><p>Capturing campus events with the GDG on Campus team.</p></article>
+      </div>
+      <div class="about-btns reveal">
+        <a href="resume.pdf" download="Arzoo-Tasleem-Arif-Resume.pdf" class="btn primary">⬇ Download Resume</a>
+        <a href="#contact" class="btn">Contact Me</a>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h3 class="title reveal">My <span class="grad">Skills</span></h3>
+      <div class="grid">
+        <article class="card tilt reveal"><h4>Programming</h4><ul class="chips"><li>Java</li><li>Python</li><li>C++</li><li>HTML</li><li>CSS</li></ul></article>
+        <article class="card tilt reveal"><h4>AI &amp; Tools</h4><ul class="chips"><li>Gemini API</li><li>Streamlit</li><li>Google Colab</li><li>GitHub</li><li>Agentic AI</li><li>AI Content Detection</li></ul></article>
+        <article class="card tilt reveal"><h4>Cybersecurity</h4><ul class="chips"><li>Deepfake Detection</li><li>Digital Threat Fundamentals (Intro)</li></ul></article>
+        <article class="card tilt reveal"><h4>Core</h4><ul class="chips"><li>Data Structures</li><li>Software Development</li></ul></article>
+        <article class="card tilt reveal"><h4>More</h4><ul class="chips"><li>Photography</li><li>Event Management</li><li>Content Planning</li><li>Team Coordination</li><li>Leadership</li></ul></article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h3 class="title reveal">Featured <span class="grad">Projects</span></h3>
+      <div class="grid">
+        <article class="card project tilt reveal" data-cat="web">
+          <div class="thumb t1">🖼</div>
+          <h4>Image Gallery</h4>
+          <p>A gallery for browsing a collection of images.</p>
+          <div class="links"><a href="https://github.com/arzookaimkhani333-w/CodeAlpha_ImageGallery" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </article>
+        <article class="card project tilt reveal" data-cat="web">
+          <div class="thumb t3">🧮</div>
+          <h4>Calculator</h4>
+          <p>A calculator for basic arithmetic operations.</p>
+          <div class="links"><a href="https://github.com/arzookaimkhani333-w/CodeAlpha_Calculator" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </article>
+        <article class="card project tilt reveal" data-cat="web">
+          <div class="thumb t2">💻</div>
+          <h4>Personal Portfolio</h4>
+          <p>Responsive portfolio website with animations and dark/light theme, built with HTML, CSS and JavaScript.</p>
+          <div class="links"><a href="https://github.com/arzookaimkhani333-w" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="resume">
+      <h3 class="title reveal">Education &amp; <span class="grad">Experience</span></h3>
+      <div class="timeline">
+        <div class="item reveal"><span>Education</span><h4>BS Computer Science</h4><p>Jinnah University for Women, Karachi</p></div>
+        <div class="item reveal"><span>Experience</span><h4>Photography Team Member, GDG on Campus</h4><p>Event photography and documentation of university workshops and technical activities.</p></div>
+        <div class="item reveal"><span>Volunteering</span><h4>CyDD 2026 Conference Volunteer</h4><p>3rd International Conference on Cybersecurity and Digital Defense. Received a Certificate of Appreciation.</p></div>
+        <div class="item reveal"><span>Certification</span><h4>Build Your First AI Agent Bootcamp</h4><p>AXORA Academy: 6-day hands-on challenge with Gemini API, Python and Streamlit.</p></div>
+        <div class="item reveal"><span>Program</span><h4>AI vs Skill Program</h4><p>AXORA Academy: technical skill-building modules.</p></div>
+      </div>
+      <p class="center reveal"><a href="resume.pdf" download="Arzoo-Tasleem-Arif-Resume.pdf" class="btn primary">⬇ Download Resume</a></p>
+    </section>
+
+    <section id="contact">
+      <h3 class="title reveal">Get In <span class="grad">Touch</span></h3>
+      <div class="contact reveal">
+        <div>
+          <p>Have a project or opportunity? Send me a message.</p>
+          <p>📧 <a href="mailto:arzookaimkhani333@gmail.com">arzookaimkhani333@gmail.com</a></p>
+          <p>💼 <a href="https://www.linkedin.com/in/arzoo-tasleem-arif-bb51bb41b" target="_blank" rel="noopener">LinkedIn</a></p>
+          <p>🐙 <a href="https://github.com/arzookaimkhani333-w" target="_blank" rel="noopener">GitHub</a></p>
+        </div>
+        <form id="form">
+          <input name="name" placeholder="Your name" aria-label="Your name" required>
+          <input name="email" type="email" placeholder="Your email" aria-label="Your email" required>
+          <textarea name="message" rows="5" placeholder="Your message" aria-label="Your message" required></textarea>
+          <button class="btn primary">Send Message</button>
+          <small id="status" role="status"></small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Arzoo Tasleem Arif. Built with HTML, CSS &amp; JavaScript.</footer>
+  <button id="top" class="top" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
